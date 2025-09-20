@@ -11,3 +11,7 @@
 .visited{
     background-color: aqua;
 }
+
+.info-1 img{
+    max-width: 250px;
+}
